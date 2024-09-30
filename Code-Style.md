@@ -1,0 +1,140 @@
+# Code Style
+
+## 🏷️명명규칙
+
+### 클래스와 인터페이스
+
+- PascalCase 사용, 명사 또는 명사구 사용 
+
+- ```public class UserAccount { }```
+
+### 메소드
+
+- camelCase 사용, 동사 또는 동사구 사용 
+
+- ```public void sendMessage(String message) { }```
+
+### 변수
+
+- camelCase 사용, 짧고 의미 있는 이름 사용 
+
+- ```String username;```
+
+### 상수
+
+- 모두 대문자로 작성, 단어 사이에 언더 스코어 사용 
+
+- ```static final int MAX_SIZE = 100;```
+
+### 패키지
+
+- 모두 소문자로 작성, 단어 구분 없이 연속해서 작성 
+
+- ```package com.mycompany.myproject.database;```
+
+
+## 🏷️ 코드 포맷팅 (Code Formatting)
+
+### 들여쓰기
+- 4개의 공백 사용 (tab)
+
+- 줄 길이
+
+- 한 줄에 120자를 넘지 않도록 함
+
+### 중괄호
+- 여는 중괄호는 선언부와 같은 줄에 위치, 닫는 중괄호는 새로운 줄에 위치 
+
+- ```if (condition) { statement1; statement2; } else { statement3; }```
+
+### 공백
+- 키워드 다음에 괄호가 오는 경우 공백 삽입
+
+- 메소드 이름과 여는 괄호 사이에는 공백 없음
+
+- 쉼표 다음에 공백 삽입 
+
+- ```for (int i = 0; i < 10; i++) { System.out.println("Count: " + i); }```
+
+- ```int sum = calculateSum(a, b, c);```
+
+
+## 🏷️ 주석 (Comments)
+
+### 클래스, 인터페이스, 메소드에는 Javadoc 주석 사용
+
+``` 
+/**
+ 사용자 계정을 나타내는 클래스
+
+ @author John Doe / public class UserAccount { 
+
+ 새 메시지를 전송합니다.
+
+ @param message 전송할 메시지 내용
+
+ @throws IllegalArgumentException 메시지가 빈 문자열인 경우 */ public void sendMessage(String message) { // 메소드 구현 } }
+ */
+```
+
+### 인라인 주석
+
+- 코드 설명이 필요한 경우 사용, 코드와 같은 줄 또는 바로 윗줄에 작성 // 사용자 나이 확인 
+
+```if (userAge < 18) { throw new IllegalArgumentException("Must be 18 or older"); }```
+
+
+## 🏷️ 클래스 구조
+
+- 패키지 문
+
+- 임포트 문
+
+- 클래스 선언
+
+- 클래스 변수
+
+- 인스턴스 변수
+
+- 생성자
+
+- 메소드 
+
+```
+package com.mycompany.myproject;
+
+import java.util.List; import java.util.ArrayList;
+
+public class UserManager { private static final int MAX_USERS = 100;
+
+private List<User> users;```
+
+ public UserManager() {
+     this.users = new ArrayList<>();
+ }
+
+ public void addUser(User user) {
+     // 메소드 구현
+ }
+
+ public User getUser(int id) {
+     // 메소드 구현
+ }
+}
+```
+
+## 🏷️ 예외처리
+
+### 구체적인 예외를 사용, 예외 메시지에 상세 정보 포함 
+
+```if (fileName == null) { throw new IllegalArgumentException("파일 이름은 null이 될 수 없습니다."); }```
+
+```
+  try {
+      // 파일 읽기 작업
+  } catch (IOException e) {
+      logger.error("fileName 에러: " + fileName, e);
+      throw new RuntimeException("파일을 실행할 수 없습니다: " + fileName, e);
+  }
+
+```
