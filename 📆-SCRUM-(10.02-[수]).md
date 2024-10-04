@@ -14,7 +14,7 @@
 | user_id      | 회원 식별자     | bigint     | Primary Key   |
 | email        | 이메일         | varchar    | NOT NULL      |
 | role         | 역할           | varchar    | NOT NULL      |
-| social_type  | 소셜 로그인 유형 | varchar    |               |
+| social_type  | 소셜 로그인 유형 | varchar    | NOT NULL      |
 | created_at   | 계정 생성일     | TIMESTAMP  | NOT NULL      |
 | updated_at   | 계정 수정일     | TIMESTAMP  | NOT NULL      |
 
@@ -24,7 +24,7 @@
 | roll_id      | 학급 식별자     | bigint     | Primary Key   |
 | roll_name    | 학급 이름       | varchar    | NOT NULL      |
 | class_code   | 학급 코드       | int        | NOT NULL      |
-| url          | URL           | varchar    |               |
+| url          | URL           | varchar    | NOT NULL      |
 | created_at   | 학급 생성일     | TIMESTAMP  | NOT NULL      |
 | updated_at   | 학급 수정일     | TIMESTAMP  | NOT NULL      |
 | user_id      | 선생님 식별자   | bigint     | Foreign Key   |
