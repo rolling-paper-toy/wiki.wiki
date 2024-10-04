@@ -3,3 +3,7 @@
 - [Code Style](https://github.com/Rolling-Paper-ToyProject/wiki/wiki/Code-Style)
 - [Git-Convention](https://github.com/Rolling-Paper-ToyProject/wiki/wiki/Git-Convention)
 - [dev branch 병합 정책](https://github.com/rolling-paper-toy/wiki/wiki/dev-branch-%EB%B3%91%ED%95%A9-%EC%A0%95%EC%B1%85)
+
+# 📆 SCRUM
+
+- [10.04 (금)]()
