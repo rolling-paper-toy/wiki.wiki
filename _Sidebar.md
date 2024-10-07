@@ -21,4 +21,4 @@
 
 ## 10월 2주차
 
-- [10.07 (월)]
+- [10.07 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.07-%5B%EC%9B%94%5D))
