@@ -11,7 +11,7 @@
 
 # 📆 SCRUM
 
-## 10월 1주차
+### 10월 1주차
 
 - [09.30 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(09.30-%5B%EC%9B%94%5D))
 - [10.01 (화)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.01-%5B%ED%99%94%5D))
@@ -19,6 +19,6 @@
 - [10.03 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.03-%5B%EB%AA%A9%5D))
 - [10.04 (금)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.04-%5B%EA%B8%88%5D))
 
-## 10월 2주차
+### 10월 2주차
 
 - [10.07 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.07-%5B%EC%9B%94%5D))
