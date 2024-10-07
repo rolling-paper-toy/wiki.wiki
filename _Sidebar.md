@@ -6,10 +6,19 @@
 - [dev branch 병합 정책](https://github.com/rolling-paper-toy/wiki/wiki/dev-branch-%EB%B3%91%ED%95%A9-%EC%A0%95%EC%B1%85)
 - [ERD](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%8A-ERD)
 
+# 📅 정기 회의
+- [10.06 (일)]
+
 # 📆 SCRUM
+
+## 10월 1주차
 
 - [09.30 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(09.30-%5B%EC%9B%94%5D))
 - [10.01 (화)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.01-%5B%ED%99%94%5D))
 - [10.02 (수)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.02-%5B%EC%88%98%5D))
 - [10.03 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.03-%5B%EB%AA%A9%5D))
 - [10.04 (금)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.04-%5B%EA%B8%88%5D))
+
+## 10월 2주차
+
+- [10.07 (월)]
