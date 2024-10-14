@@ -25,3 +25,7 @@
 - [10.08 (화)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.08-%5B%ED%99%94%5D))
 - [10.09 (수)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.09-%5B%EC%88%98%5D))
 - [10.10 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.10-%5B%EB%AA%A9%5D))
+
+### 10월 3주차
+
+- [10.14 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.14-%5B%EC%9B%94%5D))
