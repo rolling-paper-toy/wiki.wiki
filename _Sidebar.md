@@ -29,3 +29,4 @@
 ### 10월 3주차
 
 - [10.14 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.14-%5B%EC%9B%94%5D))
+- [10.14 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.17-%5B%EB%AA%A9%5D))
