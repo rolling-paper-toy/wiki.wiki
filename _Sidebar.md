@@ -31,5 +31,5 @@
 
 - [10.14 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.14-%5B%EC%9B%94%5D))
 - [10.15 (화)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.15-%5B%ED%99%94%5D))
-- [10.16 (수)]()
+- [10.16 (수)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.16-%5B%EC%88%98%5D))
 - [10.17 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.17-%5B%EB%AA%A9%5D))
