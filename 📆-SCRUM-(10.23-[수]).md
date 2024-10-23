@@ -15,4 +15,4 @@
   - 내용
 
 - 소셜로그인 OAuth 적용
-  - [피드백](https://catnip-waterlily-f44.notion.site/128f6495bc548030ac08ddf4eb7df9f7)
+  - [피드백 내용](https://catnip-waterlily-f44.notion.site/128f6495bc548030ac08ddf4eb7df9f7)
