@@ -18,11 +18,11 @@
 
 - Back-End 통해서 SWAGGER 확인하는 법
   - DOCKER로 SWAGGER 문서 열람 방법 공유
-   1. 도커 실행 (터미널에서 docker compose up -d || docker-compose up)
-   2. 스프링 서버 실행
-   3. localhost:8080/login에서 소셜로그인하고 개발자도구 application -> cookie -> Authorization에서 토큰을 복사
-   4. localhost:8080/swagger-ui/index.html로 가서 Auth(초록색 버튼)을 누르고 안에 토큰을 입력한다
-   5. 테스트해보고 I/O보고 개발 진행
+    1. 도커 실행 (터미널에서 docker compose up -d || docker-compose up)
+    2. 스프링 서버 실행
+    3. localhost:8080/login에서 소셜로그인하고 개발자도구 application -> cookie -> Authorization에서 토큰을 복사
+    4. localhost:8080/swagger-ui/index.html로 가서 Auth(초록색 버튼)을 누르고 안에 토큰을 입력한다
+    5. 테스트해보고 I/O보고 개발 진행
 
 
 
