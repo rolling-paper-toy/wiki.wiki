@@ -52,4 +52,4 @@
 
 ### 11월 1주차
 
-- [11.04 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(10.28-%5B%EC%9B%94%5D))
+- [11.04 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.04-%5B%EC%9B%94%5D))
