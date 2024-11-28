@@ -10,7 +10,8 @@
 |   현우   | **알바 이슈 👨‍💼** | **11.12 ~ 11.13** |
 
 ## ✏ SCRUM (11.12 [화]) 상세 내용
-<details><summary>배포 구조 설명</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;<details>
+<summary>배포 구조 설명</summary>
 
 ### 배포 환경
 - AWS EC2 서버 하나를 사용
