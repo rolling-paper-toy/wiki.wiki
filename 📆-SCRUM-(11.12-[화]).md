@@ -10,7 +10,7 @@
 |   현우   | **알바 이슈 👨‍💼** | **11.12 ~ 11.13** |
 
 ## ✏ SCRUM (11.12 [화]) 상세 내용
-<div style="margin-left: 20px;">
+<div>    
 <details>
 <summary>배포 구조 설명</summary>
 
