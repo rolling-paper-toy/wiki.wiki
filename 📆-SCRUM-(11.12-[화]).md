@@ -10,7 +10,8 @@
 |   현우   | **알바 이슈 👨‍💼** | **11.12 ~ 11.13** |
 
 ## ✏ SCRUM (11.12 [화]) 상세 내용
-&nbsp;&nbsp;&nbsp;&nbsp;<details>
+<div style="margin-left: 20px;">
+<details>
 <summary>배포 구조 설명</summary>
 
 ### 배포 환경
@@ -38,3 +39,4 @@ AWS EC2 서버
 간단히 말해서, 하나의 컴퓨터(EC2)에 도커로 프론트엔드와 백엔드를 깔끔하게 분리해서 실행하는 구조입니다.
 
 </details>
+<div>
