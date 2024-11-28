@@ -16,7 +16,7 @@
 - [11.10 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.10-(%EC%9D%BC)%5D)
 - [11.17 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.17-(%EC%9D%BC)%5D)
 - [11.24 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.24-(%EC%9D%BC)%5D)
-- [11.28 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.28-(%EB%AA%A9))
+- [11.28 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.28-(%EB%AA%A9)%5D)
 
 # 📆 SCRUM
 
