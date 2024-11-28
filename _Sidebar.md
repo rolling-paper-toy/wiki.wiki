@@ -7,6 +7,7 @@
 - [ERD](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%8A-ERD)
 
 # 📅 정기 회의
+- [09.30 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%5B09.30-(%EC%9B%94)%5D)
 - [10.06 (일)]
 
 # 📆 SCRUM
