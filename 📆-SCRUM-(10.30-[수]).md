@@ -7,7 +7,7 @@
 | :---------: | ------ | ------ |
 |   현수   | **리팩토링 및 dockerfile** | **리팩토링 및 paper test, ec2 학습** |
 |   원지   | **Mui css 공부 및 login page mui css 구현** | **아버님 환갑 잔치 🎉** |
-|   광우   | **user/info API 호출** | **채워주세요** |
+|   광우   | **user/info API 호출** | **roll/create 테스트 코드 구현** |
 |   현우   | **social-login 코드 수정 및 mypage data fetching** | **social-login 코드 수정 및 mypage data fetching 마무리** |
 
 
