@@ -6,7 +6,7 @@
 | :---------: | ------ | ------ |
 |   현수   | **swagger API 테스트, 개인 공부** | **Roll List 조회 구현** |
 |   원지   | **프론트 자체 테스트 방법 조사** | **roll 수정, 삭제 기능 구현 마무리하기 + 개인공부** |
-|   광우   | **개인공부 (Spring)** | **Roll Test 코드 작성 및 리팩토링** |
+|   광우   | **SPRING 공부** | **Roll Test 코드 작성 및 리팩토링** |
 |   현우   | **mypage 조회에 필요한 data fetching** | **social-login 코드 수정, mypage data fetching** |
 
 
