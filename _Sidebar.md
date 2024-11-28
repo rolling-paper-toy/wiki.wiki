@@ -6,6 +6,16 @@
 - [dev branch 병합 정책](https://github.com/rolling-paper-toy/wiki/wiki/dev-branch-%EB%B3%91%ED%95%A9-%EC%A0%95%EC%B1%85)
 - [ERD](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%8A-ERD)
 
+# 🛠️ 개인 개발
+
+## FRONT-END
+- 장원지
+- 차현우
+
+## BACK-END
+- 김현수
+- 정광우
+
 # 📅 정기 회의
 - [09.30 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%5B09.30-(%EC%9B%94)%5D)
 - [10.06 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B10.6-(%EC%9D%BC)%5D)
