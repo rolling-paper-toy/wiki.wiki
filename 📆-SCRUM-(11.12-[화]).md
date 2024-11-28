@@ -11,7 +11,7 @@
 
 ## ✏ SCRUM (11.12 [화]) 상세 내용
 &nbsp;&nbsp;&nbsp;&nbsp;<details>
-&nbsp;&nbsp;&nbsp;&nbsp;<summary>배포 구조 설명</summary>
+<summary>배포 구조 설명</summary>
 
 ### 배포 환경
 
