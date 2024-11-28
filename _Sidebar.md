@@ -74,3 +74,18 @@
 - [11.13 (수)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.13-%5B%EC%88%98%5D))
 - [11.14 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.14-%5B%EB%AA%A9%5D))
 - [11.15 (금)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.15-%5B%EA%B8%88%5D))
+
+### 11월 3주차
+
+- [11.18 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.18-%5B%EC%9B%94%5D))
+- [11.19 (화)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.19-%5B%ED%99%94%5D))
+- [11.20 (수)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.20-%5B%EC%88%98%5D))
+- [11.21 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.21-%5B%EB%AA%A9%5D))
+- [11.22 (금)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.22-%5B%EA%B8%88%5D))
+
+### 11월 4주차
+
+- [11.25 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.11-%5B%EC%9B%94%5D))
+- [11.26 (화)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.12-%5B%ED%99%94%5D))
+- [11.27 (수)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.13-%5B%EC%88%98%5D))
+- [11.28 (목)](https://github.com/rolling-paper-toy/wiki/wiki/%F0%9F%93%86-SCRUM-(11.14-%5B%EB%AA%A9%5D))
