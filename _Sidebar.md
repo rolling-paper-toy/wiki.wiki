@@ -12,7 +12,7 @@
 - [10.13 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B10.13-(%EC%9D%BC)%5D)
 - [10.20 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B10.20-(%EC%9D%BC)%5D)
 - [10.27 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B10.27-(%EC%9D%BC)%5D)
-- [11.3 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.3-(%EC%9D%BC)%5D)
+- [11.03 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.03-(%EC%9D%BC)%5D)
 - [11.10 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.10-(%EC%9D%BC)%5D)
 - [11.17 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.17-(%EC%9D%BC)%5D)
 - [11.24 (일)](https://github.com/rolling-paper-toy/wiki/wiki/%5B11.24-(%EC%9D%BC)%5D)
