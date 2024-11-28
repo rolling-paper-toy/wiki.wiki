@@ -11,23 +11,31 @@
 
 ## ✏ SCRUM (11.12 [화]) 상세 내용
 &nbsp;&nbsp;&nbsp;&nbsp;<details>
-<summary>배포 구조 설명</summary>
+&nbsp;&nbsp;&nbsp;&nbsp;<summary>배포 구조 설명</summary>
 
-### 배포 환경
+    ### 배포 환경
 
-- AWS EC2 서버 하나를 사용
-- 그 안에 Docker를 설치
-- Docker 안에 프론트엔드와 백엔드를 각각 컨테이너로 실행
+    - AWS EC2 서버 하나를 사용
+    - 그 안에 Docker를 설치
+    - Docker 안에 프론트엔드와 백엔드를 각각 컨테이너로 실행
 
-### 구조
-AWS EC2 서버 └── Docker ├── Frontend Container (React + Nginx) │ └── 포트: 80 └── Backend Container (Spring Boot) └── 포트: 8080
+    ### 구조
 
-### 작동 방식
+    ```
+    AWS EC2 서버
+    └── Docker
+        ├── Frontend Container (React + Nginx)
+        │   └── 포트: 80
+        └── Backend Container (Spring Boot)
+            └── 포트: 8080
+    ```
 
-- 사용자가 우리 서비스 도메인 접속
-- Frontend Container에서 웹 페이지 제공
-- API 요청은 Backend Container가 처리
+    ### 작동 방식
 
-간단히 말해서, 하나의 컴퓨터(EC2)에 도커로 프론트엔드와 백엔드를 깔끔하게 분리해서 실행하는 구조입니다.
+    - 사용자가 우리 서비스 도메인 접속
+    - Frontend Container에서 웹 페이지 제공
+    - API 요청은 Backend Container가 처리
 
-</details>
+    간단히 말해서, 하나의 컴퓨터(EC2)에 도커로 프론트엔드와 백엔드를 깔끔하게 분리해서 실행하는 구조입니다.
+
+    </details>
