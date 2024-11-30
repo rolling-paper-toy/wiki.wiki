@@ -9,12 +9,12 @@
 # 🛠️ 개인 개발
 
 ## FRONT-END
-- 장원지
-- 차현우
+- 원지
+- 현우
 
 ## BACK-END
-- 김현수
-- 정광우
+- 현수
+- 광우
 
 # 📅 정기 회의
 - [09.30 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%5B09.30-(%EC%9B%94)%5D)
