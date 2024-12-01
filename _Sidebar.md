@@ -9,12 +9,13 @@
 # 🛠️ 개인 개발
 
 ## FRONT-END
-- 원지
-- 현우
+### 원지
+### 현우
 
 ## BACK-END
-- 현수
-- 광우
+### 현수
+- [1주차 개발기록](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%96%BC-1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%5B%ED%99%94%5D-API-%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EC%9E%91)
+### 광우
 
 # 📅 정기 회의
 - [09.30 (월)](https://github.com/rolling-paper-toy/wiki/wiki/%5B09.30-(%EC%9B%94)%5D)
