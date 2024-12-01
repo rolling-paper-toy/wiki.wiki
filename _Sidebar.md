@@ -15,6 +15,7 @@
 ## BACK-END
 ### 현수
 - [1주차 개발기록](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%96%BC-1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%5B%ED%99%94%5D-API-%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EC%9E%91)
+- [2주차 개발기록](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 ### 광우
 
 # 📅 정기 회의
