@@ -18,10 +18,10 @@
 - [📝 2주차 개발기록 (10.11)](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-10.8)
 - [📝 3주차 개발기록 (10.18)](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 - [📝 4주차 개발기록 (10.25)](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%9B%94-4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
-- [📝 5주차 개발기록 (11.01)]
-- [📝 6주차 개발기록 (11.08)]
-- [📝 7주차 개발기록 (11.15)]
-- [📝 8주차 개발기록 (11.29)]
+- [📝 5주차 개발기록 (11.01)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%88%98-5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
+- [📝 6주차 개발기록 (11.08)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%88%98-6%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%E3%84%B9%EA%B8%B0%EB%A1%9D)
+- [📝 7주차 개발기록 (11.15)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%88%98-7%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
+- [📝 8주차 개발기록 (11.29)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%88%98-8%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%94%EB%A6%AD%EB%A1%9D)
 ### 광우
 
 # 📅 정기 회의
