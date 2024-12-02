@@ -38,7 +38,7 @@
 - [📝 7주차 개발기록 (11.15)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%88%98-7%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D)
 - [📝 8주차 개발기록 (11.29)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%88%98-8%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%94%EB%A6%AD%EB%A1%9D)
 ### 광우
-- [📝 Locust를 통한 부하테스트 (10.04)](https://github.com/rolling-paper-toy/wiki/wiki/%EA%B4%91%EC%9A%B0-1)
+- [📝 1주차 개발기록 (10.04)](https://github.com/rolling-paper-toy/wiki/wiki/%EA%B4%91%EC%9A%B0-1)
 - [📝 2주차 개발기록 (10.11)](https://github.com/rolling-paper-toy/wiki/wiki/%EA%B4%91%EC%9A%B0-2)
 - [📝 3주차 개발기록 (10.18)](https://github.com/rolling-paper-toy/wiki/wiki/%EA%B4%91%EC%9A%B0-3)
 - [📝 4주차 개발기록 (10.25)](https://github.com/rolling-paper-toy/wiki/wiki/%EA%B4%91%EC%9A%B0-4)
