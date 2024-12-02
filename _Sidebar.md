@@ -8,7 +8,7 @@
 
 # 🛠️ 개인 개발
 
-## FRONT-END
+## 🎨 FRONT-END 
 ### 현우
 - [📝 1주차 개발기록 (10.04)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%9A%B0-1%EC%A3%BC%EC%B0%A8)
 - [📝 2주차 개발기록 (10.11)](https://github.com/rolling-paper-toy/wiki/wiki/%ED%98%84%EC%9A%B0-2%EC%A3%BC%EC%B0%A8)
@@ -25,9 +25,7 @@
 - [📝 4주차 개발기록 (11.20)](https://github.com/rolling-paper-toy/wiki/wiki/%EC%9B%90%EC%A7%80-4%EC%A3%BC%EC%B0%A8)
 - [📝 5주차 개발기록 (11.27)](https://github.com/rolling-paper-toy/wiki/wiki/%EC%9B%90%EC%A7%80-5%EC%A3%BC%EC%B0%A8)
 
-
-
-## BACK-END
+## 🛠️ BACK-END 
 ### 현수
 - [📝 1주차 개발기록 (10.04)](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%96%BC-1%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-%5B%ED%99%94%5D-API-%EA%B0%9C%EB%B0%9C-%EC%8B%9C%EC%9E%91)
 - [📝 2주차 개발기록 (10.11)](https://github.com/rolling-paper-toy/wiki/wiki/10%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EB%B0%9C%EA%B8%B0%EB%A1%9D-10.8)
